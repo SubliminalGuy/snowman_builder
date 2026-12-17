@@ -17,9 +17,17 @@ html, body {
 }
 
 header {
+  position: relative;
   text-align: center;
   padding: 18px 16px 4px;
 }
+
+.logo {
+  position: absolute;
+  left: 24px;
+  top: 22px;
+}
+.logo { height: 20px; }
 
 h1 {
   margin: 0;
@@ -222,6 +230,7 @@ button {
 button:hover { background: var(--blue); color: #fff; }
 
 @media (max-width: 760px) {
+  .logo { position: static; display: inline-block; margin-bottom: 10px; }
   main { flex-direction: column; align-items: stretch; }
   #tray { flex: none; }
   #stage-wrap { flex: none; width: 100%; }
