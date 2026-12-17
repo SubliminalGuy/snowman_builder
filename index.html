@@ -18,10 +18,19 @@
   </header>
 
   <main>
-    <aside id="tray" aria-label="Schneemann-Teile">
-      <h2>Teile</h2>
-      <div id="tray-items"></div>
-    </aside>
+    <div class="sidebar">
+      <aside id="tray" aria-label="Schneemann-Teile">
+        <h2>Teile</h2>
+        <div id="tray-items"></div>
+      </aside>
+
+      <nav class="actions" aria-label="Aktionen">
+        <button id="btn-example" type="button">Beispiel zeigen</button>
+        <button id="btn-auto" type="button">Für mich bauen</button>
+        <button id="btn-save" type="button">Als Bild speichern</button>
+        <button id="btn-reset" type="button">Neu anfangen</button>
+      </nav>
+    </div>
 
     <section id="stage-wrap">
       <div id="stage" aria-label="Baufläche">
@@ -30,13 +39,6 @@
       <div id="done" hidden>Dein Schneemann ist fertig! ☃</div>
     </section>
   </main>
-
-  <footer>
-    <button id="btn-example" type="button">Beispiel zeigen</button>
-    <button id="btn-auto" type="button">Für mich bauen</button>
-    <button id="btn-save" type="button">Als Bild speichern</button>
-    <button id="btn-reset" type="button">Neu anfangen</button>
-  </footer>
 
   <script src="app.js"></script>
 </body>
