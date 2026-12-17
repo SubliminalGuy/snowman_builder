@@ -9,12 +9,12 @@
 
   // All parts come from the DIY_Schneemann_Bastelset.pdf cut-out sheet.
   const PARTS = {
-    body:     { label: 'Snowball',  src: 'assets/body.jpg',      w: 536 * S, h: 483 * S, z: 0, max: 1 },
-    armLeft:  { label: 'Arm',       src: 'assets/arm-left.png',  w: 131.6 * S, h: 106 * S, z: 1, max: 1 },
+    body:     { label: 'Schneekugel',  src: 'assets/body.jpg',      w: 536 * S, h: 483 * S, z: 0, max: 1 },
+    armLeft:  { label: 'Arm',        src: 'assets/arm-left.png',  w: 131.6 * S, h: 106 * S, z: 1, max: 1 },
     armRight: { label: 'Arm',       src: 'assets/arm-right.png', w: 134.1 * S, h: 98.8 * S, z: 1, max: 1 },
-    head:     { label: 'Head',      src: 'assets/head.svg',      w: 160 * S, h: 160 * S, z: 2, max: 1 },
-    eye:      { label: 'Eyes',      src: 'assets/eye.svg',       w: 16 * S,  h: 16 * S,  z: 3, max: 2 },
-    carrot:   { label: 'Carrot',    src: 'assets/carrot.svg',    w: 46.5 * S, h: 19 * S, z: 3, max: 1 },
+    head:     { label: 'Kopf',      src: 'assets/head.svg',      w: 160 * S, h: 160 * S, z: 2, max: 1 },
+    eye:      { label: 'Augen',      src: 'assets/eye.svg',       w: 16 * S,  h: 16 * S,  z: 3, max: 2 },
+    carrot:   { label: 'Karotte',    src: 'assets/carrot.svg',    w: 46.5 * S, h: 19 * S, z: 3, max: 1 },
   };
   const TRAY_ORDER = ['body', 'head', 'armLeft', 'armRight', 'carrot', 'eye'];
 
@@ -73,7 +73,7 @@
       const item = document.createElement('div');
       item.className = 'tray-item';
       item.dataset.type = type;
-      item.title = `Drag the ${p.label.toLowerCase()} onto the snow`;
+      item.title = `${p.label} in den Schnee ziehen`;
       item.innerHTML = `<img src="${p.src}" alt="${p.label}"><span class="label">${p.label}</span><span class="count"></span>`;
       if (type === 'eye') item.querySelector('img').style.width = '30%';
       if (type === 'carrot') item.querySelector('img').style.width = '60%';
@@ -107,7 +107,7 @@
     el.className = 'piece';
     el.style.width = `${p.w}px`;
     el.style.height = `${p.h}px`;
-    el.innerHTML = `<img src="${p.src}" alt="${p.label}"><div class="rotate-handle" title="Drag to rotate">⟳</div>`;
+    el.innerHTML = `<img src="${p.src}" alt="${p.label}"><div class="rotate-handle" title="Ziehen zum Drehen">⟳</div>`;
     const piece = { id: nextId++, type, x, y, rot, el };
     el.addEventListener('pointerdown', (e) => {
       if (e.target.classList.contains('rotate-handle')) startRotate(e, piece);
@@ -280,7 +280,7 @@
   const exampleBtn = document.getElementById('btn-example');
   exampleBtn.addEventListener('click', () => {
     example.hidden = !example.hidden;
-    exampleBtn.textContent = example.hidden ? 'Show example' : 'Hide example';
+    exampleBtn.textContent = example.hidden ? 'Beispiel zeigen' : 'Beispiel ausblenden';
   });
 
   document.getElementById('btn-save').addEventListener('click', () => {
@@ -303,7 +303,7 @@
     canvas.toBlob((blob) => {
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
-      a.download = 'my-snowman.png';
+      a.download = 'mein-schneemann.png';
       a.click();
       setTimeout(() => URL.revokeObjectURL(a.href), 1000);
     }, 'image/png');
