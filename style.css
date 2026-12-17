@@ -19,10 +19,9 @@ html, body {
 
 .brand-bar {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 6px 24px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
   padding: 18px 24px 0;
 }
 .logo { display: block; }
@@ -30,7 +29,7 @@ html, body {
 .claim {
   margin: 0;
   color: var(--brand);
-  font-size: 1.05rem;
+  font-size: .95rem;
   font-weight: 500;
 }
 
@@ -240,7 +239,7 @@ button {
 button:hover { background: var(--blue); color: #fff; }
 
 @media (max-width: 760px) {
-  .brand-bar { flex-direction: column; justify-content: center; }
+  .brand-bar { align-items: center; text-align: center; }
   main { flex-direction: column; align-items: stretch; }
   #tray { flex: none; }
   #stage-wrap { flex: none; width: 100%; }
