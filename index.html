@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snowman Builder · Do it Yourself</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Do it Yourself <span>Snowman Builder</span></h1>
+    <p class="hint">Drag the parts onto the snow. Drag a part to move it, use the round handle or the mouse wheel to rotate it, and drag it back to the box to remove it.</p>
+  </header>
+
+  <main>
+    <aside id="tray" aria-label="Snowman parts">
+      <h2>Parts</h2>
+      <div id="tray-items"></div>
+    </aside>
+
+    <section id="stage-wrap">
+      <div id="stage" aria-label="Building area">
+        <img id="example" src="assets/example.jpg" alt="Finished snowman example" hidden>
+      </div>
+      <div id="done" hidden>Your snowman is complete! ☃</div>
+    </section>
+  </main>
+
+  <footer>
+    <button id="btn-example" type="button">Show example</button>
+    <button id="btn-auto" type="button">Build it for me</button>
+    <button id="btn-save" type="button">Save as picture</button>
+    <button id="btn-reset" type="button">Start over</button>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
