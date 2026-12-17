@@ -18,4 +18,4 @@ und rufe http://localhost:8000 auf. Funktioniert auch direkt mit GitHub Pages.
 
 ## Grafiken
 
-Alles in `assets/` stammt aus dem PDF: Schneekugel und Beispielbild sind die Rasterbilder des PDFs, die Arme sind die PDF-Bilder mit ihren Transparenzmasken, und Kopf, Karotte, Augen sowie das Kopfarbyte-Logo sind als SVG aus den Vektorformen des PDFs übernommen, in den Größen des Bogens.
+Alles in `assets/` stammt aus dem PDF: Schneekugel und Beispielbild sind die Rasterbilder des PDFs, die Arme sind die PDF-Bilder mit ihren Transparenzmasken, und Kopf, Karotte, Augen sowie das Kopfarbyte-Logo sind als SVG aus den Vektorformen des PDFs übernommen, in den Größen des Bogens. Das Logo verlinkt auf https://kopfarbyte.com/, der Claim steht in der Markenfarbe `#8b1538`.

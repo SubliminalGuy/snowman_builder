@@ -4,6 +4,7 @@
   --ice: #eef4f9;
   --line: #b9c9d6;
   --accent: #e9434d;
+  --brand: #8b1538; /* Kopfarbyte claim colour, from kopfarbyte.com */
 }
 
 * { box-sizing: border-box; }
@@ -16,18 +17,26 @@ html, body {
   background: var(--ice);
 }
 
-header {
-  position: relative;
-  text-align: center;
-  padding: 18px 16px 4px;
+.brand-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 18px 24px 0;
+}
+.logo { display: block; }
+.logo img { display: block; height: 20px; }
+.claim {
+  margin: 0;
+  color: var(--brand);
+  font-size: .95rem;
+  font-weight: 500;
 }
 
-.logo {
-  position: absolute;
-  left: 24px;
-  top: 22px;
+header {
+  text-align: center;
+  padding: 10px 16px 4px;
 }
-.logo { height: 20px; }
 
 h1 {
   margin: 0;
@@ -230,7 +239,7 @@ button {
 button:hover { background: var(--blue); color: #fff; }
 
 @media (max-width: 760px) {
-  .logo { position: static; display: inline-block; margin-bottom: 10px; }
+  .brand-bar { align-items: center; text-align: center; }
   main { flex-direction: column; align-items: stretch; }
   #tray { flex: none; }
   #stage-wrap { flex: none; width: 100%; }
